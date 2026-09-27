@@ -20,15 +20,15 @@ const projects = [
         "company": "Portfolio Project",
         "location": "Lynchburg, VA",
         "date": "March 2026 - May 2026",
-        "skills": ["React Native", "Node.js", "Express.js", "SQLite"],
+        "skills": ["React Native", "Express.js", "SQLite", "REST APIs"],
         "highlights": [
-            "Developer-Centric Social Platform",
-            "Project Sharing and Networking",
-            "Tinder-Like Swipe Interface"
+            "Gesture-Driven Developer Matching",
+            "Algorithmic Video Feed for Discovery",
+            "Cursor-Paginated REST APIs"
         ],
-        "context": "As part of CSCN 408, a mini-capstone course, our team was tasked with developing a large-scale application to solve a problem of our choice. We chose to develop a social media platform for developers to share their projects and connect with other developers.",
+        "context": "Our team set out to build a large-scale application solving a problem of our choice for a mini-capstone course, and identified a gap in dedicated social platforms for developers to share projects and connect with one another.",
         "description": [
-            "Merged has two parts: Repo Reels, a Intagram-reels like feed showcasing interesting open-source projects, and Merged, a Tinder-like swipe interface which allows developers to connect with other developers based on shared interests and project preferences. This platform aims to foster collaboration and networking within the developer community."
+            "Architected a full-stack mobile application using React Native and an Express.js backend, delivering a gesture-driven developer matching system and an algorithmic vertical video feed (Repo Reels) for open-source project discovery. Designed a normalized SQLite schema and REST APIs with cursor pagination to optimize feed latency."
         ],
         "link": "https://github.com/jeffreyv101/Merged"
     },
@@ -40,13 +40,13 @@ const projects = [
         "location": "Lynchburg, VA",
         "date": "August 2025 - May 2026",
         "highlights": [
-            "Workflow Engine Extension",
-            "Multi-Language Script Support",
-            "Sandboxed Execution Environment"
+            "KubernetesClient SDK Integration",
+            "Sandboxed Job Orchestration",
+            "Container Log Streaming"
         ],
-        "skills": ["C#", "Python", "PowerShell", "Docker", "Kubernetes"],
+        "skills": ["C#/.NET", "Kubernetes", "Docker", "KubernetesClient SDK"],
         "description": [
-            "As part of a capstone project with CloudFit Software, extended the organization's workflow engine to execute Python and PowerShell scripts within a sandboxed environment using Docker containers orchestrated by Kubernetes. Developed a user-friendly interface for script submission and result retrieval, enhancing the platform's versatility and user experience."
+            "Engineered a C#/.NET workflow extension using the official KubernetesClient SDK to programmatically provision, schedule, and orchestrate containerized job executions for Python and PowerShell automation scripts. Designed secure, sandboxed execution runtimes via Docker and Kubernetes Jobs, injecting scripts and arguments dynamically through environment variables and streaming container logs to track job completion and error telemetry."
         ],
         "link": "NA"
     },
@@ -60,9 +60,9 @@ const projects = [
             "Virtual Banking System for Kids",
             "Parental Controls and Monitoring"
         ],
-        "context": "For this project, I tasked myself with developing a family financial education platform to help parents teach their children about money management as I felt that there never was a good dedicated platform for this purpose.",
+        "context": "Identified a gap in dedicated tools for teaching kids financial literacy and built a full-stack platform to fill it.",
         "description": [
-            "For this project, I developed a comprehensive family financial education platform that allows parents to teach their children about money management through a virtual banking system. The platform includes features such as virtual bank accounts, transactions, savings goals, and educational resources to help families learn about personal finance together."
+            "Developed a comprehensive family financial education platform that lets parents teach children money management through a virtual banking system, including virtual bank accounts, transactions, savings goals, parental controls, and educational resources for families to learn personal finance together."
         ],
         "link": "https://familyfinlit.org"
     },
@@ -80,9 +80,9 @@ const projects = [
         ],
         "context": "",
         "description": [
-            "Built a generative AI chatbot for the TWR360 platform to help users find relevant content. Click the link below to go to the TWR360 homepage where the chatbot widget will be located on the lower right corner:"
+            "Built a production generative AI assistant for the TWR360 platform using the Google Generative AI API and custom backend middleware, implementing API rate limiting, error handling, and session state management to help thousands of active users find relevant content. Click the link below to go to the TWR360 homepage where the chatbot widget will be located on the lower right corner:"
         ],
-        "link": "https://twr360.org"
+        "link": "NA"
     },
     {
         "title": "Weather Dashboard Application",
@@ -99,7 +99,7 @@ const projects = [
         ],
         "context": "",
         "description": [
-            "Developed a weather dashboard application that provides real-time weather data and forecasts for any location using the OpenWeatherMap API. The application features an interactive dashboard with dynamic visualizations and user-friendly navigation."
+            "Built a weather dashboard application delivering real-time data and forecasts for any location via the OpenWeatherMap API, featuring an interactive dashboard with dynamic visualizations."
         ],
         "link": "https://github.com/jeffreyv101/weather-app"
     },
@@ -118,7 +118,7 @@ const projects = [
         ],
         "context": "",
         "description": [
-            "Developed a website for the Liberty University Software Development Club to help students find resources and information about the club. The website includes information about upcoming events, club resources, and projects."
+            "Built and launched the club's website as an information hub, covering upcoming events, resources, and member projects."
         ],
         "link": "https://lusdc.org"
     },
@@ -156,22 +156,23 @@ const projects = [
         ],
         "context": "",
         "description": [
-            "Led the development of a JSON feed to XML feed converter to develop a robust podcast delivery system for internal use for the TWR360 platform in a club team of 10 members using V-shaped methodology."
+            "Led development of a JSON-to-XML feed converter powering a robust internal podcast delivery system for the TWR360 platform, coordinating a 10-engineer team using V-shaped methodology."
         ],
         "link": "NA"
     },
     {
-        "title": "JPMorgan Software Engineering Virtual Experience",
+        "title": "JPMorgan Chase Software Engineering Simulation",
         "image": "",
         "demo-image": "",
         "skills": ["Java", "Maven", "Spring", "Kafka", "SQL", "REST API"],
         "highlights": [
-            "Stock Price Data Feed Application",
-            "JPMorgan Chase & Co Frameworks"
+            "Event-Driven Streaming Backend",
+            "Kafka Message Brokering",
+            "In-Memory Persistence Prototyping"
         ],
-        "context": "Simulated the development of a risk-sensitive, high-performance banking backend system used at a large global financial-services firm, focusing on streaming data ingestion, microservices communication and rapid prototyping of reliable services.",
+        "context": "Completed a JPMorgan Chase engineering simulation modeling a risk-sensitive, high-performance banking backend, focusing on streaming data ingestion, microservices communication, and rapid prototyping of reliable services.",
         "description": [
-            "Set up and configured a Spring Boot application codebase, establishing development environment and build pipelines. Implemented event-driven message processing by integrating Apache Kafka as a message broker to handle transactional streams, enabling asynchronous, decoupled workflows. Developed and managed an in-memory H2 database layer to support rapid prototyping of persistence logic and service state without external dependencies."
+            "Set up and configured a Spring Boot application codebase, establishing the development environment and build pipeline. Implemented event-driven message processing by integrating Apache Kafka as a message broker to handle transactional streams, enabling asynchronous, decoupled workflows. Developed and managed an in-memory H2 database layer to support rapid prototyping of persistence logic and service state without external dependencies."
         ],
         "link": "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/J.P.%20Morgan/R5iK7HMxJGBgaSbvk_J.P.%20Morgan_sZPzENtiAe9DFXqeJ_1692719265228_completion_certificate.pdf"
     }

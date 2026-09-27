@@ -195,7 +195,7 @@
                         <svg class="mb-4 text-white w-7 h-7" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                             <rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>
                         </svg>
-                        <p class="text-xs font-bold leading-relaxed tracking-wide text-white uppercase">CI/CD, Azure, AWS, Google Cloud, Docker</p>
+                        <p class="text-xs font-bold leading-relaxed tracking-wide text-white uppercase">C#/.NET, SQL Server,<br>Distributed Systems</p>
                         <div class="flex justify-end mt-4">
                             <div class="bg-white/10 rounded-lg p-1.5">
                                 <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -315,6 +315,13 @@
                                     <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
                                 </svg>
                                 <p class="text-sm italic text-gray-400">{edu.minor}</p>
+                            </div>
+                        {/if}
+                        {#if edu.certifications}
+                            <div class="flex flex-wrap gap-2 mt-4">
+                                {#each edu.certifications as cert}
+                                    <span class="px-3 py-1 text-xs font-medium text-blue-300 border rounded-full border-blue-400/30 bg-blue-500/10">{cert}</span>
+                                {/each}
                             </div>
                         {/if}
                     </div>

@@ -5,37 +5,40 @@ import cloudfit from '$lib/assets/experience/cloudfit.jpeg'
 
 let experience = [
     {
-        "title": "DevSecOps Engineer",
+        "title": "Software Development Engineer",
         "image": cloudfit,
         "company": "CloudFit Software",
         "location": "Lynchburg, VA",
         "date": "June 2026 - Present",
-        "skills": ["Azure Bicep", "C#", "Python", "Docker"],
+        "skills": ["C#/.NET", "SQL Server", "React/Redux", "Azure Bicep"],
         "highlights": [
-            "IaC Solution Architecture",
-            "Backend Automation"
+            "DoD Compliant Cloud Infrastructure",
+            "Full-Stack Feature Development",
+            "Cloud Cost & Telemetry Optimization"
         ],
         "description": [
-            "Architecting and developing modular Infrastructure-as-Code (IaC) solutions using Azure Bicep.",
-            "Applying core software engineering practices—including strict Git version control, modular code architecture, and automated validation linting—to secure and streamline cloud infrastructure deployments.",
-            "Designing and automating backend utilities to optimize internal deployment workflows."
+            "Optimized application telemetry and structured logging, reducing cloud log ingestion by 30% and recurring cloud spend by $1,000/month while maintaining robust diagnostic tracking.",
+            "Engineered MVC full-stack features using C#/.NET, SQL Server, and React/Redux, increasing feature velocity by 10%.",
+            "Provisioned secure, compliant cloud infrastructure using Azure Bicep (IaC) within a DoD High Impact environment, ensuring high availability, strict access controls, and operational reliability for hundreds of users."
         ]
     },
     {
-        "title": "Software Analyst",
+        "title": "Software Engineer – Web & Automation",
         "image": liberty,
-        "company": "Liberty University - Transportation & Facilities",
+        "company": "Liberty University's Facilities Planning & Management Department",
         "location": "Lynchburg, VA",
-        "date": "Aug 2025 - May 2026",
-        "skills": ["Python", "LLMs", "Machine Learning"],
+        "date": "Apr 2025 - May 2026",
+        "skills": ["Python", "Computer Vision", "LLMs", "Web Development"],
         "highlights": [
-            "Automation Scripting",
-            "Machine Learning Integration",
-            "Process Improvement"
+            "Automated ETL & CV Audit Pipeline",
+            "Web Portal Redesign",
+            "Process Acceleration"
         ],
         "description": [
-           "Conducted a full audit of Liberty University's asset tracking system, verifying and correcting thousands of vehicle/trailer related assets to ensure data accuracy and integrity.",
-           "Automated the audit process using fine-tuned LLMs, reducing audit time from 10 minutes to ~2 minutes, and reducing project completion time from 12 months to 3 months."
+            "Built an automated Python ETL and computer-vision audit pipeline utilizing localized LLMs, accelerating vehicle/trailer asset verification cycle times from 10 minutes to ~2 minutes and shrinking project completion time from 12 months to 3 months.",
+            "Led the development of a redesigned website for the department, collaborating with the department to gather requirements and ensure the website met their needs and expectations.",
+            "Created and implemented an all-new design to unite the 5+ departments that fall under the FPM umbrella, keeping in line with the existing format specifications of the overall Liberty.edu domain.",
+            ""
         ]
     },
     {
@@ -44,33 +47,15 @@ let experience = [
         "company": "Genworth Financial",
         "location": "Richmond, VA",
         "date": "May 2025 - Aug 2025",
-        "skills": ["CI/CD", "Kubernetes", "Databricks", "Data Governance"],
+        "skills": ["CI/CD", "Docker", "Kubernetes", "Databricks"],
         "highlights": [
-            "CI/CD Pipeline Development",
+            "CI/CD Pipeline Architecture",
             "Databricks FinOps Dashboards",
-            "Data Governance Research"
+            "Anomaly Alerting"
         ],
         "description": [
-            "Spearheaded the development and deployment of a full CI/CD pipeline for a full-stack Next.js/fastAPI/GraphQL application, leveraging Docker and Kubernetes to prioritize consistent performance and uptime.",
-            "Developed Databricks-based FinOps dashboards to visualize cost trends and anomalies, integrating automated reporting for abnormal or inefficient cluster usage to drive cost optimization and accountability across teams.",
-            "Led research into Databricks Unity Catalog and DataHub integrations as part of a migration to the Databricks platform."
-        ]
-    },
-    {
-        "title": "Web Design Assistant",
-        "image": liberty,
-        "company": "Liberty University - Facilities Planning and Management",
-        "location": "Lynchburg, VA",
-        "date": "Apr 2025 - May 2025",
-        "skills": ["Web Design", "UI/UX", "Collaboration"],
-        "highlights": [
-            "Website Redesign",
-            "Cross-Department Collaboration",
-            "UI/UX Implementation"
-        ],
-        "description": [
-            "Led the development of a redesigned website for the department, collaborating with the department to gather requirements and ensure the website met their needs and expectations.",
-            "Created and implemented an all-new design to unite the 5+ departments that fall under the FPM umbrella, keeping in line with the existing format specifications of the overall Liberty.edu domain."
+            "Architected automated CI/CD pipelines on GitLab for containerized FastAPI, GraphQL, and Next.js services using Docker and Kubernetes, standardizing build validation and automated testing suites.",
+            "Developed FinOps monitoring dashboards within Databricks to track compute cluster utilization, implementing automated alerting rules to identify anomalous usage and optimize infrastructure costs across teams."
         ]
     },
     {
@@ -79,33 +64,15 @@ let experience = [
         "company": "Trans World Radio",
         "location": "Cary, NC",
         "date": "May 2024 - Aug 2024",
-        "skills": ["Generative AI", "Google Cloud", "Strapi.js", "JavaScript"],
+        "skills": ["JavaScript", "Google Generative AI", "Strapi.js", "Google Cloud"],
         "highlights": [
-            "Generative AI Integration",
-            "Front-End and Back-End Development",
-            "Google Cloud Services"
+            "Generative AI Backend Middleware",
+            "Front-End Refactor",
+            "CMS Integration"
         ],
         "description": [
-            "Researched, designed, developed, and integrated a generative LLM AI assistant for thousands of users through a first-of-its-kind custom-designed API with Google Generative AI.",
-            "Refactored and redesigned front-end and back-end elements on pages such as the main resources page and a partner’s outreach page using Google Cloud services, Strapi.js, a proprietary backend system, and JavaScript."
-        ]
-    },
-    {
-        "title": "Information Technology Intern / Instructor",
-        "image": "",
-        "company": "Lavner Education",
-        "location": "Cherry Hill, NJ",
-        "date": "June 2023 - Aug 2023",
-        "skills": ["IT Support", "Instruction", "Supervision"],
-        "highlights": [
-            "IT Support and Maintenance",
-            "Student Instruction",
-            "Camp Supervision"
-        ],
-        "description": [
-            "Streamlined computer hardware and software setup and maintenance processes, optimizing inventory management and ensuring seamless program and device operations at camp.",
-            "Facilitated a fun, safe, and engaging environment for students aged from 6-14, teaching new technology concepts, and encouraging creative thinking.",
-            "Ensured a secure atmosphere throughout camp by constantly supervising the ~50 students the camp would host."
+            "Engineered a production generative AI assistant using the Google Generative AI API and custom backend middleware, implementing API rate limiting, error handling, and session state management for thousands of active users.",
+            "Refactored core public web components (including the primary resources and partner outreach portals) using JavaScript, while updating CMS content structures in Strapi.js and integrating with existing backend services hosted on Google Cloud."
         ]
     }
 ]
