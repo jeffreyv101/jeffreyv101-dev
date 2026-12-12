@@ -10,14 +10,16 @@ let experience = [
         "company": "CloudFit Software",
         "location": "Lynchburg, VA",
         "date": "June 2026 - Present",
-        "skills": ["C#/.NET", "SQL Server", "React/Redux", "Azure Bicep"],
+        "skills": ["C#/.NET", "Playwright", "SQL Server", "React/Redux", "Azure Bicep"],
         "highlights": [
-            "DoD Compliant Cloud Infrastructure",
-            "Full-Stack Feature Development",
-            "Cloud Cost & Telemetry Optimization"
+            "AI-Enabled Compliance Engine",
+            "MVC Full-Stack Feature Development",
+            "Playwright E2E Testing Structure",
+            "Secure Cloud Infrastructure Provisioning"
         ],
         "description": [
-            "Optimized application telemetry and structured logging, reducing cloud log ingestion by 30% and recurring cloud spend by $1,000/month while maintaining robust diagnostic tracking.",
+            "Established the organization-wide Playwright end-to-end testing structure and authored reference implementations for reusable C# .NET packages across multiple engineering engagements.",
+            "Integrated an AI-enabled compliance engine to automate documentation creation and generation for various security standards.",
             "Engineered MVC full-stack features using C#/.NET, SQL Server, and React/Redux, increasing feature velocity by 10%.",
             "Provisioned secure, compliant cloud infrastructure using Azure Bicep (IaC) within a DoD High Impact environment, ensuring high availability, strict access controls, and operational reliability for hundreds of users."
         ]

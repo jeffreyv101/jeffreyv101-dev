@@ -91,7 +91,7 @@ const projects = [
         "company": "Personal Project",
         "location": "N/A",
         "date": "February 2026 - March 2026",
-        "skills": ["Next.js", "Tailwind CSS", "TypeScript", "RapidAPI"],
+        "skills": ["Next.js", "Tailwind CSS", "TypeScript", "OpenWeatherMap API"],
         "highlights": [
             "Real-Time Weather Data",
             "Interactive Dashboard",
@@ -120,7 +120,7 @@ const projects = [
         "description": [
             "Built and launched the club's website as an information hub, covering upcoming events, resources, and member projects."
         ],
-        "link": "https://lusdc.org"
+        "link": "https://github.com/lusdc/website"
     },
     {
         "title": "Liberty University Facilities Planning & Management Website",
